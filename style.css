@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hwb(0 100% 0% / 0.561);
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    text-align: center;
+    font-size: 3em;
+    color: rgb(41, 35, 224);
+    margin: 15px 0;
+}
+
+.wrapper {
+    text-align: center;
+}
+
+.gif {
+    display: block;
+    margin: auto;
+    max-width: 250px;
+    border-radius: 10px;
+}
+
+.btn-group {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 50px; /* space between buttons */
+}
+
+button {
+    width: 150px;
+    height: 40px;
+    color: #fff;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.yes-btn {
+    margin-left: -200px;
+    background-color: rgb(105, 115, 255);
+}
+
+.no-btn {
+    margin-right: -200px;
+    background-color: rgb(255, 0, 43);
+    position: absolute; /* so it can run away */
+}
